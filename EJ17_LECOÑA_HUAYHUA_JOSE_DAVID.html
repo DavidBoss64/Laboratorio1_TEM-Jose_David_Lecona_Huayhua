@@ -1,0 +1,36 @@
+<html> <!--Inicio del documento html.-->
+    <head> <!--Infromacion general del documento html.-->
+        <title>Ejercicio 17</title> <!--Titulo del documento html. Visible en la barra de navegacion.-->
+    </head>
+    <body> <!--Inicio del cuerpo del documento html.-->
+        <h2 align="center">Registro de Persona</h2> <!--Encabezado nivel 2-->
+        <form action=""> <!--Define un formulario (Solo se indican etiquetas y atributos necesarios para mandar emails) -->
+        <table border="1" align="center"> <!--Inserta una tabla. Debe encerrar etiquetas de filas (<tr>) y celdas (<td>).-->
+            <tr> <!--Inserta una fila dentro la tabla. Debe encerrar etiquetas de celdas (<td>) -->
+                <td>Nombres: </td> <!--Inserta una celda dentro de la fila -->
+                <td><input type="text" name="nombres" id="nombres" placeholder="Ingrese su nombre "></td> <!--Inserta una celda dentro de la fila -->
+                <!--(Input) Define un campo Text o Password dentro del Form -->
+            </tr>
+            <tr>
+                <td>Apellidos: </td>
+                <td><input type="text" name="apellidos" id="apellidos" placeholder="Ingrese sus apellidos"></td>
+                <!--(Input) Define un campo Text o Password dentro del Form -->
+            </tr>
+            <tr>
+                <td>Edad: </td>
+                <td><input type="number" name="edad" id="edad"></td>
+                <!--(Input) Define un campo Text o Password dentro del Form -->
+            </tr>
+            <tr>
+                <td>Genero: </td>
+                <td>Masculino<input type="radio" name="genero" id="genero">Femenino <input type="radio" name="genero" id="genero"></td>
+            </tr>
+            <tr>
+                <td align="center" colspan="2">
+                    <input  type="submit">
+                </td>
+            </tr>
+        </table>
+        </form>
+    </body> <!--Fin del cuerpo del documento html.-->
+</html> <!--Fin del documento html.-->
